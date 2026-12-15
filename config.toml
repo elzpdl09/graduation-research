@@ -1,0 +1,37 @@
+[dataset]
+human_labels_finalized = true # 사람의 최종 라벨 검토 전에는 학습/평가 분할을 차단
+
+[paths]
+source_dataset = "C:/Users/dkbae/Downloads/character_ability_dataset.csv"
+dataset = "artifacts/data_preparation/cleaned_dataset.csv"
+approvals = "artifacts/data_preparation/label_approvals.csv"
+artifact_dir = "artifacts"
+split_manifest = "artifacts/data_preparation/split_manifest.json"
+test_dataset = "artifacts/data_preparation/splits/test.csv"
+hybrid_reference_dir = "artifacts/hybrid_evaluation/reference"
+hybrid_output_dir = "artifacts/hybrid_evaluation"
+
+[embedding]
+model_id = "models/bge-m3-finetuned"
+candidates = ["models/bge-m3-finetuned"]
+local_files_only = true
+max_sequence_length = 8192
+
+[qwen]
+model_id = "Qwen/Qwen3.5-2B"
+model_path = "models/qwen3.5-2b"
+local_files_only = true
+device = "auto"
+dtype = "auto"
+max_new_tokens = 900
+prompt_path = "prompts/qwen_final_prompt.txt"
+
+[hybrid]
+top_k = 3
+min_similarity = 0.35
+
+[split]
+seed = 42
+test_fraction = 0.1666666667
+validation_fraction = 0.1666666667
+

@@ -1,0 +1,9 @@
+# Model inference environment; install PyTorch separately for the active runtime.
+# This avoids assuming CUDA on the local Intel Arc system.
+sentence-transformers>=3.4,<6
+transformers>=5.11,<6
+accelerate>=1,<2
+safetensors>=0.4,<1
+numpy>=1.26,<3
+pandas>=2.2,<4
+matplotlib>=3.8,<4

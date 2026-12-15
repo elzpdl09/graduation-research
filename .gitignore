@@ -1,0 +1,14 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+*.zip
+*.tar.gz
+models/
+artifacts/
