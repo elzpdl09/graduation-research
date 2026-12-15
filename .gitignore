@@ -11,4 +11,3 @@ __pycache__/
 *.zip
 *.tar.gz
 models/
-artifacts/

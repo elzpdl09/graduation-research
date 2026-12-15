@@ -1,0 +1,111 @@
+{
+  "source_path": "C:\\Users\\dkbae\\Downloads\\character_ability_dataset.csv",
+  "source_encoding": "cp949",
+  "output_encoding": "utf-8-sig",
+  "source_row_count": 120,
+  "headers": [
+    "character_name",
+    "ability_description",
+    "score_1",
+    "score_2",
+    "score_3",
+    "score_4",
+    "score_5_multiplier",
+    "score_6",
+    "CPI",
+    "character_id",
+    "label_review_status",
+    "label_approved",
+    "label_approval_source",
+    "score_1_approved",
+    "score_2_approved",
+    "score_3_approved",
+    "score_4_approved",
+    "score_5_approved",
+    "score_6_approved"
+  ],
+  "valid_complete_rows": 120,
+  "approved_rows": 120,
+  "excluded_rows": 0,
+  "approval_summary": {
+    "approved": 120,
+    "unapproved": 0,
+    "review_required": 0,
+    "per_score_approval_counts": {
+      "score_1": 120,
+      "score_2": 120,
+      "score_3": 120,
+      "score_4": 120,
+      "score_5": 120,
+      "score_6": 120
+    },
+    "all_valid_rows_approved": true
+  },
+  "human_labels_finalized": true,
+  "duplicate_character_names": [],
+  "exact_duplicate_descriptions": [],
+  "cpi_recalculated_rows": 120,
+  "cpi_changes": [
+    {
+      "row_number": 121,
+      "character_name": "손오공(드래곤볼)",
+      "old_CPI": "42",
+      "new_CPI": "44.2"
+    }
+  ],
+  "normalized_score_cells": [
+    {
+      "row_number": 110,
+      "character_name": "기라티나 (포켓몬스터)",
+      "column": "score_4",
+      "old_value": "\\6",
+      "new_value": "6"
+    }
+  ],
+  "review_required": [],
+  "split_seed": 42,
+  "split_targets": {
+    "train": 80,
+    "validation": 20,
+    "test": 20
+  },
+  "split_counts": {
+    "train": 80,
+    "validation": 20,
+    "test": 20
+  },
+  "split_manifest": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\split_manifest.json",
+  "split_grouping": "연결 성분 단위: 같은 작품 또는 동일 캐릭터 이름을 공유하면 한 split에 배정",
+  "split_leakage_check": {
+    "work_overlap": false,
+    "character_overlap": false
+  },
+  "labels_confirmed": true,
+  "approval_ledger": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\label_approvals.csv",
+  "embedding_data": {
+    "train": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\embedding\\train.jsonl",
+    "validation": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\embedding\\validation.jsonl",
+    "test": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\embedding\\test.jsonl"
+  },
+  "qwen_data": {
+    "train": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\qwen\\train.jsonl",
+    "validation": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\qwen\\validation.jsonl",
+    "test": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\qwen\\test.jsonl"
+  },
+  "split_csvs": {
+    "train": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\splits\\train.csv",
+    "validation": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\splits\\validation.csv",
+    "test": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\splits\\test.csv"
+  },
+  "cleaned_csv": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\cleaned_dataset.csv",
+  "review_csv": "C:\\Users\\dkbae\\졸심연\\artifacts\\data_preparation\\review_required.csv",
+  "notes": [
+    "원본 CSV는 덮어쓰지 않음",
+    "승인 기록의 행 번호·이름·여섯 점수 snapshot이 원본 점수와 모두 일치해야 승인됨",
+    "유효 점수 행 CPI는 공식으로 재계산",
+    "정규화 가능한 역슬래시 숫자 셀은 정수로 정규화",
+    "임베딩 의미 유사 Pair/Triplet은 자동 정답으로 생성하지 않음",
+    "Train만 Qwen few-shot 후보; Validation/Test는 평가용으로 분리",
+    "human_labels_finalized는 모든 행별 승인 및 점수 검증이 통과한 경우에만 true"
+  ]
+}

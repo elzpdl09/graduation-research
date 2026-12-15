@@ -1,0 +1,37 @@
+{
+  "split": "validation",
+  "count": 20,
+  "qwen": {
+    "total": 20,
+    "success_count": 20,
+    "failure_count": 0,
+    "success_rate": 1.0,
+    "mae": 12.565,
+    "bias_pred_minus_actual": -11.725,
+    "overestimate_rate": 0.05,
+    "underestimate_rate": 0.9,
+    "tie_rate": 0.05,
+    "mean_inference_seconds": 5.863684797286988
+  },
+  "hybrid": {
+    "total": 20,
+    "success_count": 0,
+    "failure_count": 0,
+    "not_run_count": 20,
+    "success_rate": null,
+    "mae": null,
+    "bias_pred_minus_actual": null,
+    "overestimate_rate": null,
+    "underestimate_rate": null,
+    "tie_rate": null,
+    "mean_inference_seconds": null
+  },
+  "paired_success_count": 0,
+  "paired_shared_success_rate": 0.0,
+  "paired_qwen_mae": null,
+  "paired_hybrid_mae": null,
+  "qwen_failure_ids": [],
+  "hybrid_failure_ids": [],
+  "hybrid_predictions_present": false,
+  "hybrid_evaluation_ran": false
+}
